@@ -1,0 +1,9 @@
+{
+  "name": "smarter-compact",
+  "version": "1.0.0",
+  "description": "Gives Claude tools to check its own context usage and compact itself, with a self-written note to resume after.",
+  "author": { "name": "ManyGlue0", "url": "https://github.com/ManyGlue0" },
+  "repository": "https://github.com/ManyGlue0/smarter-compact",
+  "license": "MIT",
+  "keywords": ["compaction", "context", "compact", "tools"]
+}

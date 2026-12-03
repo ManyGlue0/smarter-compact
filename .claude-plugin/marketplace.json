@@ -1,0 +1,6 @@
+{
+  "name": "smartercomp",
+  "description": "smarter-compact: lets Claude check its own context usage and compact itself.",
+  "owner": { "name": "ManyGlue0" },
+  "plugins": [{ "name": "smarter-compact", "source": "./" }]
+}
