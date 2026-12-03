@@ -33,7 +33,7 @@ The guidance on *when* to compact lives in the tool descriptions: at a natural b
 
 ## Requirements
 
-Claude Code with mod (function hooks) support. Tested on Claude Code 2.1.310 and 2.1.333. Mods are an early-access feature, so the API may change between releases.
+Claude Code with mod (function hooks) support. Tested on Claude Code 2.1.310 and 2.1.333.
 
 ## Install
 
